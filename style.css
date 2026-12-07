@@ -1,0 +1,155 @@
+/* ===============================
+   BASE
+================================ */
+* {
+    box-sizing: border-box;
+}
+
+body.tsip-chat-body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f7f8;
+    height: 100dvh;
+    overflow: hidden;
+}
+
+/* ===============================
+   HEADER
+================================ */
+.tsip-chat-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 10px 14px;
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    /* 🔥 KEY FIX */
+    gap: 6px;
+    z-index: 1000;
+}
+
+.tsip-header-title {
+    flex: 1 1 100%;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    color: #e61e1d;
+}
+
+.tsip-header-right {
+    display: flex;
+    gap: 10px;
+    margin-left: auto;
+}
+
+.tsip-header-avatar {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: red;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+}
+
+/* ===============================
+   CHAT LAYOUT
+================================ */
+.tsip-chat-layout {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    padding-top: 60px;
+}
+
+/* ===============================
+   CHAT MESSAGES
+================================ */
+.tsip-chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px;
+    padding-bottom: 100px;
+}
+
+/* ===============================
+   INPUT AREA
+================================ */
+.tsip-chat-input-wrapper {
+    position: sticky;
+    bottom: 0;
+    background: #ececec;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.tsip-chat-input {
+    flex: 1;
+    border: none;
+    resize: none;
+    outline: none;
+    padding: 10px 14px;
+    border-radius: 16px;
+    font-size: 14px;
+    max-height: 140px;
+}
+
+.tsip-send-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background: #bdbdbd;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* ===============================
+   SCROLL BUTTON
+================================ */
+.tsip-scroll-latest {
+    position: fixed;
+    right: 16px;
+    bottom: 110px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    background: #fff;
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.tsip-scroll-latest.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* ===============================
+   MOBILE FIXES
+================================ */
+@media (max-width: 480px) {
+
+    .tsip-header-title {
+        font-size: 15px;
+    }
+
+    .tsip-chat-input {
+        font-size: 13px;
+    }
+
+    .tsip-send-btn {
+        width: 36px;
+        height: 36px;
+    }
+}
